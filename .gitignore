@@ -1,0 +1,43 @@
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output files (can be regenerated)
+output/
+results.json
+
+# Large data files
+*.pdf
+data/
+
+# Logs
+*.log
+
+# Model cache (if any)
+.cache/
+models/

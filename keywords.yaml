@@ -1,0 +1,282 @@
+# PDF Parser Engine - Keyword Configuration
+# See devPlan.md for keyword extraction requirements
+#
+# Format:
+#   canonical: The normalized keyword name (used in output)
+#   synonyms: List of terms that match this keyword (case-insensitive)
+#   match_config:
+#     fuzzy_threshold: 0-100 similarity score for fuzzy matching (default: 85)
+#     case_sensitive: Whether to match case (default: false)
+#     whole_word: Match whole words only (default: true)
+#   context_extraction:
+#     chars_before: Characters to extract before match (default: 100)
+#     chars_after: Characters to extract after match (default: 100)
+#   section_constraint: Optional section the keyword must appear in (for special cases)
+
+keywords:
+  # 1. Overview / Company Profile
+  - canonical: "overview"
+    synonyms:
+      - "overview"
+      - "about us"
+      - "business"
+      - "who we are"
+      - "what we do"
+      - "company profile"
+      - "nature of operations"
+      - "general information"
+      - "note 1"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+  # 2. Risk Factors
+  - canonical: "risk_factors"
+    synonyms:
+      - "risks"
+      - "risk factors"
+      - "harms"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+  # 3. Risk Management
+  - canonical: "risk_management"
+    synonyms:
+      - "risk management"
+      - "mitigation"
+      - "hedging"
+      - "credit risk"
+      - "liquidity risk"
+      - "currency risk"
+      - "market risk"
+      - "interest rate risk"
+      - "operational risk"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+  # 4. Legal Risk
+  - canonical: "legal_risk"
+    synonyms:
+      - "litigation"
+      - "lawsuits"
+      - "disputes"
+      - "settlements"
+      - "contingencies"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+  # 5. Strategy
+  - canonical: "strategy"
+    synonyms:
+      - "strategy"
+      - "mission"
+      - "growth"
+      - "financial objectives"
+      - "strategic objectives"
+      - "strategic priorities"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+  # 6. Management Discussion (Special: Only from management report section)
+  - canonical: "management"
+    synonyms:
+      - "management discussion"
+      - "management analysis"
+      - "management's discussion"
+      - "financial highlights"
+      - "key financials"
+      - "financial performance"
+      - "revenue"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 150
+      chars_after: 200
+    section_constraint: "management_report"
+    notes: "Extract financial highlights ONLY from management report section, NOT from notes to company"
+
+  # 7. Auditor Report
+  - canonical: "auditor_report"
+    synonyms:
+      - "audit"
+      - "auditor"
+      - "independent"
+      - "independent auditor"
+      - "audit report"
+      - "auditor's report"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+  # 8. ESG Management Analysis Overview
+  - canonical: "esg_management_analysis_overview"
+    synonyms:
+      - "roles"
+      - "directors"
+      - "committee"
+      - "board of directors"
+      - "governance"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+  # 9. ESG Business Strategy (Environmental)
+  - canonical: "esg_business_strategy"
+    synonyms:
+      - "emissions"
+      - "climate"
+      - "environment"
+      - "renewable"
+      - "sustainability"
+      - "carbon"
+      - "greenhouse"
+      - "environmental"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+  # 10. ESG Management Acquisitions and Divestitures
+  - canonical: "esg_management_acquisitions_and_divestitures"
+    synonyms:
+      - "acquisitions"
+      - "divestitures"
+      - "disposal"
+      - "acquire"
+      - "acquired"
+      - "divestiture"
+      - "acquisition"
+      - "disposed"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+  # 11. Company Outlook
+  - canonical: "company_outlook"
+    synonyms:
+      - "forecast"
+      - "projections"
+      - "estimates"
+      - "outlook"
+      - "future"
+      - "guidance"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+  # 12. Supplier Concentration
+  - canonical: "supplier_concentration"
+    synonyms:
+      - "supplier"
+      - "suppliers"
+      - "raw material"
+      - "raw materials"
+      - "sourcing"
+      - "supply chain"
+      - "vendor"
+      - "vendors"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+  # 13. Market Position
+  - canonical: "market_position"
+    synonyms:
+      - "competition"
+      - "competitive"
+      - "market"
+      - "market share"
+      - "industry"
+      - "competitors"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+  # 14. Business Model
+  - canonical: "business_model"
+    synonyms:
+      - "operating segment"
+      - "segment reporting"
+      - "business segment"
+      - "business model"
+      - "segments"
+      - "reportable segments"
+    match_config:
+      fuzzy_threshold: 95
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 100
+      chars_after: 100
+
+# Global matching settings
+global_settings:
+  default_fuzzy_threshold: 95
+  default_case_sensitive: false
+  default_whole_word: true
+  default_context_chars_before: 100
+  default_context_chars_after: 100
+  
+  # Section detection keywords (for section_constraint filtering)
+  section_markers:
+    management_report:
+      - "management's discussion and analysis"
+      - "management discussion and analysis"
+      - "management report"
+    notes_to_financial_statements:
+      - "notes to financial statements"
+      - "notes to the financial statements"
+      - "notes to consolidated financial statements"

@@ -1,0 +1,14 @@
+# PDF Parser Engine - Dependencies
+# Semantic Annual Report Labeling System
+
+# PDF Parsing with layout awareness
+PyMuPDF>=1.23.0
+
+# HuggingFace Transformers for Zero-Shot Classification
+transformers>=4.35.0
+
+# PyTorch backend
+torch>=2.0.0
+
+# YAML configuration parsing
+PyYAML>=6.0
