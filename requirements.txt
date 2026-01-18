@@ -7,6 +7,12 @@ PyMuPDF>=1.23.0
 # HuggingFace Transformers for Zero-Shot Classification
 transformers>=4.35.0
 
+# Sentence Transformers for Few-Shot Classification
+sentence-transformers>=2.2.0
+
+# NumPy for embeddings
+numpy>=1.24.0
+
 # PyTorch backend
 torch>=2.0.0
 

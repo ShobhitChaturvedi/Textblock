@@ -81,6 +81,7 @@ class ZeroShotClassifier:
         self,
         model_name: str = "facebook/bart-large-mnli",
         confidence_threshold: float = 0.8,
+        hypothesis_template: str = "This text is about {}.",
         device: Optional[int] = None  # None = auto-detect, -1 for CPU, 0+ for GPU
     ):
         """
@@ -89,10 +90,12 @@ class ZeroShotClassifier:
         Args:
             model_name: HuggingFace model name for zero-shot classification
             confidence_threshold: Minimum confidence to consider a match valid
+            hypothesis_template: Template used by BART (must contain {})
             device: Device to run on (None=auto, -1=CPU, 0+=GPU)
         """
         self.model_name = model_name
         self.confidence_threshold = confidence_threshold
+        self.hypothesis_template = hypothesis_template
         # Auto-detect device if not specified
         self.device = device if device is not None else detect_device()
         self._pipeline = None
@@ -132,7 +135,8 @@ class ZeroShotClassifier:
         result = self._pipeline(
             text,
             candidate_labels=candidate_labels,
-            multi_label=multi_label
+            multi_label=multi_label,
+            hypothesis_template=self.hypothesis_template
         )
         
         # Extract top prediction

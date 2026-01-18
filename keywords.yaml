@@ -19,13 +19,16 @@ keywords:
     synonyms:
       - "overview"
       - "about us"
-      - "business"
+      - "about"
       - "who we are"
       - "what we do"
       - "company profile"
       - "nature of operations"
       - "general information"
       - "note 1"
+      # SEC 10-K specific (full heading patterns)
+      - "item 1. business"
+      - "description of business"
     match_config:
       fuzzy_threshold: 95
       case_sensitive: false
@@ -40,6 +43,9 @@ keywords:
       - "risks"
       - "risk factors"
       - "harms"
+      # SEC 10-K specific (full heading patterns)
+      - "item 1a. risk factors"
+      - "item 1a risk factors"
     match_config:
       fuzzy_threshold: 95
       case_sensitive: false
@@ -53,7 +59,6 @@ keywords:
     synonyms:
       - "risk management"
       - "mitigation"
-      - "hedging"
       - "credit risk"
       - "liquidity risk"
       - "currency risk"
@@ -76,6 +81,9 @@ keywords:
       - "disputes"
       - "settlements"
       - "contingencies"
+      # SEC 10-K specific (full heading patterns)
+      - "item 3. legal proceedings"
+      - "legal proceedings"
     match_config:
       fuzzy_threshold: 95
       case_sensitive: false
@@ -93,6 +101,9 @@ keywords:
       - "financial objectives"
       - "strategic objectives"
       - "strategic priorities"
+      # SEC 10-K specific
+      - "forward-looking"
+      - "forward looking"
     match_config:
       fuzzy_threshold: 95
       case_sensitive: false
@@ -111,6 +122,10 @@ keywords:
       - "key financials"
       - "financial performance"
       - "revenue"
+      # SEC 10-K specific (full heading patterns)
+      - "item 7. management's discussion"
+      - "management's discussion and analysis"
+      - "md&a"
     match_config:
       fuzzy_threshold: 95
       case_sensitive: false
@@ -124,12 +139,15 @@ keywords:
   # 7. Auditor Report
   - canonical: "auditor_report"
     synonyms:
-      - "audit"
       - "auditor"
-      - "independent"
       - "independent auditor"
       - "audit report"
       - "auditor's report"
+      - "independent registered public accounting"
+      # SEC 10-K specific (full heading patterns)
+      - "item 8. financial statements"
+      - "financial statements and supplementary data"
+      - "report of independent registered"
     match_config:
       fuzzy_threshold: 95
       case_sensitive: false
@@ -146,6 +164,11 @@ keywords:
       - "committee"
       - "board of directors"
       - "governance"
+      # SEC 10-K specific (full heading patterns)
+      - "item 10. directors"
+      - "item 10. officers"
+      - "corporate governance"
+      - "executive officers"
     match_config:
       fuzzy_threshold: 95
       case_sensitive: false
@@ -184,6 +207,8 @@ keywords:
       - "divestiture"
       - "acquisition"
       - "disposed"
+      # SEC 10-K specific
+      - "business combinations"
     match_config:
       fuzzy_threshold: 95
       case_sensitive: false
@@ -237,6 +262,9 @@ keywords:
       - "market share"
       - "industry"
       - "competitors"
+      # SEC 10-K specific
+      - "item 1"
+      - "competitive position"
     match_config:
       fuzzy_threshold: 95
       case_sensitive: false
@@ -261,6 +289,23 @@ keywords:
     context_extraction:
       chars_before: 100
       chars_after: 100
+
+  # 15. Irrelevant / Noise (Internal use for classifier)
+  - canonical: "irrelevant"
+    synonyms:
+      - "table of contents"
+      - "contents"
+      - "index"
+      - "page"
+      - "figure"
+      - "continued"
+    match_config:
+      fuzzy_threshold: 90
+      case_sensitive: false
+      whole_word: true
+    context_extraction:
+      chars_before: 50
+      chars_after: 50
 
 # Global matching settings
 global_settings:

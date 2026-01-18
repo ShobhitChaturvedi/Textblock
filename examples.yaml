@@ -1,0 +1,202 @@
+# Few-Shot Classification Examples
+# ================================
+# Provide 3-10 example text snippets for each category.
+# Examples should represent ACTUAL content that belongs to each category.
+#
+# TIPS FOR GOOD EXAMPLES:
+# - Use real sentences/paragraphs from your annual reports
+# - Include varied examples (different phrasings, contexts)
+# - Focus on content that is commonly misclassified
+# - Longer examples (2-3 sentences) work better than short phrases
+
+examples:
+  # 1. Management Discussion & Analysis
+  # Includes: Financial highlights, key metrics, performance discussion
+  management:
+    description: "Financial highlights, key metrics, MD&A content with numbers"
+    content_examples:
+      - "Revenue for the year was $4.2 billion, an increase of 12% compared to prior year. This growth was primarily driven by strong demand in our core markets."
+      - "Operating profit increased to $890 million with EBITDA margin of 21.3%. The improvement reflects our focus on operational efficiency."
+      - "Cash flow from operations reached $1.1 billion, up 15% year-over-year, demonstrating strong working capital management."
+      - "Net income attributable to shareholders was $542 million, or $2.34 per diluted share, compared to $478 million in the prior year."
+      # ADD YOUR OWN EXAMPLES FROM ACTUAL PDFs BELOW:
+      # - "Your example here..."
+
+  # 2. Risk Factors
+  # Includes: Identified risks, potential threats, risk disclosures
+  risk_factors:
+    description: "Risk factors, potential risks, threats to the business"
+    content_examples:
+      - "The Company faces significant risks related to changes in consumer preferences and market conditions that could adversely affect demand for our products."
+      - "Economic downturns, geopolitical instability, or changes in trade policies could materially impact our operations and financial results."
+      - "We are exposed to cybersecurity risks that could result in data breaches, reputational damage, and significant financial losses."
+      - "Failure to attract and retain key personnel could negatively impact our ability to execute our strategic initiatives."
+      - "Changes in regulatory requirements or tax laws could increase our compliance costs and affect profitability."
+
+  # 3. Risk Management
+  # Includes: Risk mitigation strategies, hedging, controls
+  risk_management:
+    description: "Risk mitigation strategies, hedging activities, risk controls"
+    content_examples:
+      - "The Company uses forward contracts and options to hedge foreign currency exposure arising from international operations."
+      - "Credit risk is mitigated through diversification of the customer base and credit limits established based on customer financial health."
+      - "Interest rate risk is managed using a combination of fixed and floating rate borrowings, with derivatives used to achieve the desired mix."
+      - "The Group maintains comprehensive insurance coverage for operational risks including property damage and business interruption."
+      - "We have established a risk management framework overseen by the Audit Committee to identify, assess, and monitor key risks."
+
+  # 4. Legal Risk
+  # Includes: Litigation, lawsuits, legal disputes, contingencies
+  legal_risk:
+    description: "Litigation, legal disputes, lawsuits, regulatory actions"
+    content_examples:
+      - "The Company is currently a defendant in a class action lawsuit alleging violations of securities laws. Management believes the claims are without merit."
+      - "During the year, the Group settled a patent infringement dispute for $15 million, which has been recorded as an exceptional item."
+      - "We are subject to ongoing investigations by regulatory authorities regarding compliance with antitrust regulations in certain markets."
+      - "Legal contingencies totaling $25 million have been provided for in the financial statements relating to pending litigation matters."
+      - "The Company received a notice of assessment from tax authorities claiming additional taxes of $8 million, which is being contested."
+
+  # 5. Strategy
+  # Includes: Business strategy, mission, strategic objectives
+  strategy:
+    description: "Business strategy, strategic objectives, mission, growth plans"
+    content_examples:
+      - "Our strategy focuses on three pillars: innovation-led growth, operational excellence, and strategic acquisitions to expand market presence."
+      - "The Company aims to achieve sustainable double-digit revenue growth through geographic expansion and new product development."
+      - "We are committed to becoming the market leader in sustainable solutions, with a target of 50% revenue from eco-friendly products by 2030."
+      - "Our mission is to deliver innovative solutions that create value for customers while generating long-term returns for shareholders."
+      - "Strategic priorities include digital transformation, cost optimization, and building strategic partnerships in emerging markets."
+
+  # 6. Overview / Company Profile
+  # Includes: Company description, history, what the company does
+  overview:
+    description: "Company overview, profile, description of principal activities"
+    content_examples:
+      - "XYZ Corporation is a leading global provider of technology solutions, serving customers in over 50 countries across six continents."
+      - "The Company was incorporated in 1985 and is headquartered in London, with regional offices in New York, Singapore, and Frankfurt."
+      - "Our principal activities include the design, manufacture, and distribution of industrial equipment for the energy and infrastructure sectors."
+      - "The Group operates through three business segments: Consumer Products, Industrial Solutions, and Professional Services."
+      - "We employ approximately 25,000 people worldwide and are listed on the London Stock Exchange."
+      # SEC 10-K style 'Description of Business' content
+      - "The Company is one of the world's leading entertainment services with approximately 300 million paid memberships in over 190 countries."
+      - "ABC Inc. was incorporated in Delaware in 1997 and began operations in 1998. The Company provides streaming entertainment services to subscribers worldwide."
+      - "The Company is a global technology company that provides products and services to consumers and businesses across multiple platforms and devices."
+
+  # 7. Auditor Report
+  # Includes: Independent auditor's report, audit opinion, audit matters
+  auditor_report:
+    description: "Independent auditor's report, audit opinion, key audit matters"
+    content_examples:
+      - "In our opinion, the financial statements give a true and fair view of the state of the Group's affairs as at 31 December 2023."
+      - "We have audited the financial statements in accordance with International Standards on Auditing issued by the IAASB."
+      - "Key audit matters are those matters that required significant auditor attention during the audit of the financial statements."
+      - "Our responsibility is to express an opinion on these financial statements based on our audit conducted in accordance with ISAs."
+      - "We conducted our audit in accordance with ISAs (UK) and applicable law. We have fulfilled our ethical responsibilities."
+
+  # 8. ESG Governance / Board Oversight
+  # Includes: Board of directors, governance, committees
+  esg_management_analysis_overview:
+    description: "Corporate governance, board of directors, committee oversight"
+    content_examples:
+      - "The Board of Directors comprises nine members, including five independent non-executive directors."
+      - "The Audit Committee meets quarterly to review financial reporting, internal controls, and risk management processes."
+      - "The Remuneration Committee is responsible for setting executive compensation in line with our pay-for-performance philosophy."
+      - "Each director is required to complete annual training on governance, ethics, and their fiduciary responsibilities."
+      - "The Chairman leads the Board in its oversight of management and ensures effective communication with shareholders."
+
+  # 9. ESG Environmental / Sustainability
+  # Includes: Environmental initiatives, emissions, climate, sustainability
+  esg_business_strategy:
+    description: "Environmental sustainability, climate initiatives, emissions reduction"
+    content_examples:
+      - "We reduced our carbon emissions by 25% compared to baseline year 2019, progressing towards our net-zero target by 2050."
+      - "The Group has committed to sourcing 100% renewable electricity across all operations by 2030."
+      - "Our sustainability strategy focuses on reducing waste, improving energy efficiency, and developing eco-friendly products."
+      - "We invested $50 million in renewable energy projects during the year, including solar installations at our manufacturing facilities."
+      - "Scope 1 and 2 greenhouse gas emissions totaled 125,000 tonnes CO2e, a reduction of 15% from the prior year."
+
+  # 10. Acquisitions and Divestitures
+  # Includes: M&A activity, business combinations, disposals
+  esg_management_acquisitions_and_divestitures:
+    description: "Acquisitions, divestitures, business combinations, M&A"
+    content_examples:
+      - "In March 2023, the Group completed the acquisition of ABC Technologies for $250 million, expanding our capabilities in AI solutions."
+      - "The Company divested its non-core logistics business for $80 million, generating a gain on disposal of $15 million."
+      - "The acquisition added 500 employees and is expected to contribute $50 million in annual revenue."
+      - "During the year, we completed two bolt-on acquisitions totaling $45 million to strengthen our product portfolio."
+      - "The disposal of the discontinued operations generated net cash proceeds of $120 million."
+
+  # 11. Company Outlook / Future Projections
+  # Includes: Forecasts, guidance, future expectations
+  company_outlook:
+    description: "Future outlook, forecasts, guidance, expectations"
+    content_examples:
+      - "For fiscal year 2024, management expects revenue growth in the range of 8-12% and operating margin expansion of 50-100 basis points."
+      - "We anticipate continued strong demand in our key markets, supported by favorable demographic trends and increasing adoption of our solutions."
+      - "Capital expenditure is expected to be approximately $400 million as we invest in capacity expansion and technology upgrades."
+      - "Looking ahead, we remain cautiously optimistic about the market environment, while monitoring potential macroeconomic headwinds."
+      - "The Company expects to generate free cash flow of $500-600 million in the coming year, supporting our dividend policy."
+
+  # 12. Supplier / Supply Chain
+  # Includes: Supplier relationships, raw materials, sourcing
+  supplier_concentration:
+    description: "Supplier relationships, supply chain, raw materials, sourcing"
+    content_examples:
+      - "The Company sources raw materials from approximately 200 suppliers across 30 countries, with no single supplier accounting for more than 5% of purchases."
+      - "We have implemented a supplier diversification program to reduce reliance on any single source and mitigate supply chain risks."
+      - "Strategic partnerships with key suppliers have been established to secure long-term supply of critical components."
+      - "Raw material costs increased by 8% during the year due to global supply chain disruptions and inflationary pressures."
+      - "Our procurement team conducts regular supplier audits to ensure compliance with quality standards and ethical sourcing practices."
+
+  # 13. Market Position / Competition
+  # Includes: Market share, competitive position, industry dynamics
+  market_position:
+    description: "Market position, competitive landscape, market share, industry"
+    content_examples:
+      - "The Company holds a leading market position with approximately 15% share in the global industrial equipment market."
+      - "We compete primarily with three major global players and numerous regional competitors across our operating markets."
+      - "Our competitive advantages include proprietary technology, strong brand recognition, and an extensive distribution network."
+      - "The industry is expected to grow at a CAGR of 6% over the next five years, driven by infrastructure development in emerging markets."
+      - "We continue to invest in R&D to maintain our competitive edge and respond to evolving customer needs."
+
+  # 14. Business Model / Segments
+  # Includes: Operating segments, segment reporting
+  business_model:
+    description: "Business model, operating segments"
+    content_examples:
+      - "The Group operates through three reportable segments: North America, Europe, and Asia-Pacific, each contributing roughly one-third of total revenue."
+      - "Our business model is based on recurring subscription revenue, which accounted for 65% of total revenue in the current year."
+
+  # 15. Irrelevant / Noise
+  irrelevant:
+    description: "Table of contents, page fragments, legal boilerplate, tables, CEO letters"
+    content_examples:
+      - "Contents Page Table of Contents Introduction 1 Strategic Report 2 Financial Statements 45 Notes 50 Auditor Report"
+      - "This page intentionally left blank. Company Name | Annual Report 2023 | Page 45 of 120"
+      - "Continued on next page... See Note 1 for more details. Figures in millions of USD unless otherwise stated."
+      - "1.2 3.4 5.6 7.8 9.0 (1.2) - 45.6 78.9 123.4 (45.2) 567.8 901.2"
+      - "For the year ended December 31, 2023. All rights reserved. Registered Office: 123 Business Street, London."
+      # SEC 10-K TOC-style entries (section names listed without content)
+      - "Report of Independent Registered Public Accounting Firm Consolidated Statements of Operations Consolidated Statements of Comprehensive Income Consolidated Statements of Cash Flows"
+      - "Item 1. Business Item 1A. Risk Factors Item 1B. Unresolved Staff Comments Item 2. Properties Item 3. Legal Proceedings"
+      - "Part I Part II Part III Part IV Signatures Exhibits Financial Statement Schedules"
+      - "PART I Item 1. Business Item 1A. Risk Factors Item 1B. Unresolved Staff Comments Item 2. Properties"
+      # CEO Letters / Chairman's Messages / Shareholder Letters
+      - "Dear Shareholders, I am pleased to present our annual report for the fiscal year. This year has been transformative for our company as we navigated challenges and seized opportunities."
+      - "Dear Stakeholders, On behalf of the Board of Directors, I am delighted to share with you the highlights of our performance this year."
+      - "To Our Shareholders, As we reflect on the past year, I want to thank our employees, customers, and partners for their continued support and trust in our vision."
+      - "Fellow Shareholders, It gives me immense pleasure to present to you the annual report. We have achieved significant milestones and are well positioned for future growth."
+      - "I am pleased to present this annual report which showcases our commitment to excellence and value creation for all stakeholders. Looking ahead, we remain focused on sustainable growth."
+
+# Classification Settings
+settings:
+  # Minimum similarity score to consider a match
+  similarity_threshold: 0.45
+  
+  # Number of similar examples to consider for voting
+  k_neighbors: 5
+  
+  # Weight for few-shot vs zero-shot in hybrid mode (0.0 = zero-shot only, 1.0 = few-shot only)
+  few_shot_weight: 0.7
+  
+  # Fallback to zero-shot if few-shot confidence is below this
+  fallback_threshold: 0.35
